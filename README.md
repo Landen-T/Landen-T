@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Landen Thompson 👋
 
-<!--
-**Landen-T/Landen-T** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+I am an engineering student at Fayetteville Technical Community College in the aerospace field
+excited to learn C++
 
-Here are some ideas to get you started:
+## In My Free Time 🎯
+I am really big into lots of very diverse hobbies, to name a few 3D printing, Magic the Gathering,
+video games, watching sports, and many other miscellaneous things. I live by the quote 
+"A jack of all trades is a master of none."
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- C++
+
+## Fun Fact
+I own many thousands of dollars' worth of trading cards
+
+## Find Me
+- 📫 Right here on GitHub!
